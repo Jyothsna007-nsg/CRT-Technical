@@ -10,7 +10,7 @@ def nprime(t):
         if(f==0):
             c+=1
             if(c==t):
-                return n;
+                return n
         n+=1
 n=int(input())
 sum=0

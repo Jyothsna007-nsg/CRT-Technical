@@ -1,0 +1,15 @@
+l=[10,5,1,6,11,7,24,2,19]
+t=[]
+r=[]
+i=0
+while(i!=len(l)):
+    while(len(t)!=0 and t[-1]>l[i]):
+            t.pop()
+    if(len(t)==0):
+        r.append(-1)
+        t.append(l[i])
+    elif(t[-1]<=l[i]):
+        r.append(t[-1])
+        t.append(l[i])
+    i+=1
+print(r)
